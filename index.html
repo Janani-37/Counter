@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing:border-box ;
+            padding: 0px;
+            margin: 0px;
+        }
+        body{
+            background-color: black;
+            color: rgb(5, 5, 5);
+            height: 100vh;
+        }
+        
+        .Container{
+            display: flex;
+            justify-content: center;
+            justify-content: space-between;
+            align-items: center;
+            margin: 250px auto;
+            width: 150px;
+            background-color: aqua;
+            border-radius: 20px;
+            padding: 20px 30px;
+
+        }
+        .Container:hover{
+            background-color: rgb(16, 229, 236);
+        }
+        .btn{
+            background-color: transparent;
+            border: none;
+            font-weight: bold;
+        }
+        .data_container{
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="Container">
+        <button class="btn" onclick="decrese()">&#8722;</button>
+        <div class="data_container" id="data_container">ADD</div>
+        <button class="btn" onclick="increse()">&#43;</button>
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>
